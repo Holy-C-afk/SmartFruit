@@ -1,0 +1,24 @@
+Apple Golden
+Apple Red
+Apple Granny Smith
+Apple Pink Lady
+Apple Red Delicious
+Banana
+Orange
+Lemon
+Limes
+Strawberry
+Blueberry
+Raspberry
+Mango
+Pineapple
+Avocado
+Watermelon
+Peach
+Pear
+Grape White
+Grape Blue
+Kiwi
+Cherry
+Plum
+Pomegranate
